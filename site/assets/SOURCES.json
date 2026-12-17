@@ -1,0 +1,103 @@
+[
+  {
+    "asset": "logo.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/06/cropped-logo-1-2.png",
+    "original_sha256": "a8f3e25e384224c797ebe66717a648a3abd226156a2589b1160df320a423b918"
+  },
+  {
+    "asset": "nozzle.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/forsunka-zao-dolya.jpg",
+    "original_sha256": "5b4aaa27b3fab9bb494f1fdb4a86590862cfd53f58fc92b34b16e57414ea7349"
+  },
+  {
+    "asset": "pika.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/forsunki-tipa-pika-1.jpg",
+    "original_sha256": "a897658c9a3f88f194810be3e1a2312cae37ff0985c9a93d7f3b3029bca152d1"
+  },
+  {
+    "asset": "sewer-nozzles.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/forsunki-tipa-kanalopromivochnaja.jpg",
+    "original_sha256": "4a991be6ea03150bbeaa908309f4058e6836817457aca74e801c10a8786bda45"
+  },
+  {
+    "asset": "service.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/06/cropped-remont-spectehniki.jpg",
+    "original_sha256": "b0d2eca4b7be584e667d7a7ae8608f96995ebdc0c737d17c1498f0721a49778a"
+  },
+  {
+    "asset": "cleaning.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/06/cropped-ochistka-teploobmennogo-oborudovanija.jpg",
+    "original_sha256": "98ad70a7302f42a7e8648c6b79af966df13851679873ee2262ba2b1d70c8615f"
+  },
+  {
+    "asset": "accessories.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/proizvodstvo-aksessuarov.jpg",
+    "original_sha256": "f307ad835776b319280e72153d856c1e97791dba1de0b0208aa7899c1ee25875"
+  },
+  {
+    "asset": "covers.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/06/cropped-proizvodstvo-krishek.jpg",
+    "original_sha256": "c2468694d2d9b0d05827f1c9b2c8643668c9fd6ecf5741f58dfd2753fb4c501b"
+  },
+  {
+    "asset": "uvt.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/uvt-2.jpg",
+    "original_sha256": "3fe03beac70f8fe6018a6659f916f1df4640b299e8217c64517a2399c13fdb72"
+  },
+  {
+    "asset": "roller.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/opora-rolikovaja.jpg",
+    "original_sha256": "5ad49e753cd24f11377791e2d0bec649c740e5055c95a6a5146174c7a7ab0a9a"
+  },
+  {
+    "asset": "aquabrush.jpg",
+    "source": "https://www.dolya.com/wp-content/uploads/2020/07/akvajersh-dolya.jpg",
+    "original_sha256": "9ccdad1b285ffbf44cc3055ba07a58dd2013c39b298ba2db078c4f08a5c83c6f"
+  },
+  {
+    "asset": "hero-truck.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2025/04/katalog-2025-kombinirovannie-kanalpromivochnie-avtomobili.pdf",
+    "pdf_page": 1,
+    "original_sha256": "ee20957d395ecbe3d3f0b47b38106e84429e2b6e79a211c5ba2c9a25462e8834"
+  },
+  {
+    "asset": "mvu-631228.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2025/04/katalog-2025-kombinirovannie-kanalpromivochnie-avtomobili.pdf",
+    "pdf_page": 2,
+    "original_sha256": "ee20957d395ecbe3d3f0b47b38106e84429e2b6e79a211c5ba2c9a25462e8834"
+  },
+  {
+    "asset": "sitrak.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2025/04/katalog-2025-kombinirovannie-kanalpromivochnie-avtomobili.pdf",
+    "pdf_page": 3,
+    "original_sha256": "ee20957d395ecbe3d3f0b47b38106e84429e2b6e79a211c5ba2c9a25462e8834"
+  },
+  {
+    "asset": "mvu-4381.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2025/04/katalog-2025-kombinirovannie-kanalpromivochnie-avtomobili.pdf",
+    "pdf_page": 7,
+    "original_sha256": "ee20957d395ecbe3d3f0b47b38106e84429e2b6e79a211c5ba2c9a25462e8834"
+  },
+  {
+    "asset": "uvd.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2025/04/katalog-forsunki-uvd-accessuary-2025.pdf",
+    "pdf_page": 2,
+    "original_sha256": "248ed73b60c0fa71aa914af0a3e86b0d355983a1c541a304c6428b637362fe4b"
+  },
+  {
+    "asset": "trailer.png",
+    "source": "https://www.dolya.com/wp-content/uploads/2025/04/katalog-forsunki-uvd-accessuary-2025.pdf",
+    "pdf_page": 3,
+    "original_sha256": "248ed73b60c0fa71aa914af0a3e86b0d355983a1c541a304c6428b637362fe4b"
+  },
+  {
+    "asset_group": "aquabrush",
+    "source": "https://www.dolya.com/akvajorsh-dlja-ochistki-kanalizacii/",
+    "note": "Photos not yet used in prototype"
+  },
+  {
+    "asset_group": "grill",
+    "source": "https://www.dolya.com/jekomangal/",
+    "note": "Photos not yet used in prototype"
+  }
+]

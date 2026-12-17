@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ДОЛЯ — варианты оформления сайта</title>
+  <link rel="icon" href="site/assets/logo.png">
+  <style>
+    :root{--ink:#18283c;--muted:#5f6f80;--line:#dde3e9;--paper:#f5f7fa;--night:#111f32}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Segoe UI',Arial,sans-serif}
+    a{color:inherit}
+    .wrap{width:min(1300px,calc(100% - 64px));margin:auto}
+    header{padding:28px 0;border-bottom:1px solid var(--line)}
+    header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    header img{width:120px;height:auto}
+    header span{font-size:12px;color:var(--muted);text-align:right;line-height:1.5}
+    h1{font-family:'Bahnschrift','Segoe UI',Arial,sans-serif;font-size:clamp(34px,4vw,52px);line-height:1.08;letter-spacing:-1.4px;margin:46px 0 16px;font-weight:600}
+    .lead{max-width:780px;font-size:16px;color:#55677a;margin:0 0 40px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:44px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+    .card.primary{border-color:#8ea9c9;box-shadow:0 10px 30px #111f3210}
+    .shot{display:block;background:var(--night);aspect-ratio:1.44;overflow:hidden;position:relative}
+    .shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+    .body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+    .num{font:600 11px/1 Consolas,monospace;letter-spacing:1.4px;color:#6a7a8c;text-transform:uppercase}
+    .badge{display:inline-block;align-self:flex-start;margin-bottom:12px;background:#e8eef7;color:#1b53b3;border-radius:20px;padding:4px 11px;font-size:12px}
+    h2{font-family:'Bahnschrift','Segoe UI',Arial,sans-serif;font-size:25px;line-height:1.18;letter-spacing:-.5px;margin:9px 0 12px;font-weight:600}
+    .desc{font-size:14px;line-height:1.65;color:#5b6c7e;margin:0 0 20px;flex:1}
+    .swatches{display:flex;gap:8px;margin-bottom:20px}
+    .swatches i{width:30px;height:30px;border-radius:50%;background:var(--swatch);border:1px solid #d3dbe4;display:block}
+    .button{display:block;text-align:center;text-decoration:none;background:var(--night);color:#fff;border-radius:6px;padding:13px 18px;font-size:14px;font-weight:600}
+    .button:hover{background:#24405f}
+    .sub{display:flex;justify-content:center;gap:18px;margin-top:12px;font-size:13px}
+    .sub a{text-underline-offset:3px}
+    .guide{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 32px;margin-bottom:40px}
+    .guide h2{font-size:24px;margin-top:0}
+    .guide ol{margin:12px 0 0;padding-left:22px;color:#55677a;font-size:15px}
+    .guide li+li{margin-top:6px}
+    .note{font-size:13px;color:#6b7a89;margin-top:18px}
+    footer{padding:0 0 34px;font-size:12px;color:#7b8896}
+    :focus-visible{outline:3px solid #1b53b3;outline-offset:4px}
+    @media(max-width:980px){.grid{grid-template-columns:1fr}.shot{aspect-ratio:1.8}.body{padding:22px}.desc{font-size:15px}}
+    @media(max-width:650px){.wrap{width:calc(100% - 32px)}header .wrap{align-items:flex-start;gap:16px}header img{width:96px}header span{font-size:11px;max-width:180px}h1{margin-top:34px}.lead{font-size:15px;margin-bottom:28px}.guide{padding:22px}.guide ol{font-size:14px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><img src="site/assets/logo.png" alt="ДОЛЯ"><span>Проект обновления сайта<br>Выбор оформления · декабрь 2026</span></div></header>
+  <main class="wrap">
+    <h1>Три варианта.<br>Один и тот же сайт.</h1>
+    <p class="lead">Структура, содержание и логотип во всех вариантах одинаковые. Отличаются фон, акцент и характер подачи. Откройте вариант, пройдите по каталогу и карточке оборудования, посмотрите с телефона — и выберите один номер.</p>
+
+    <div class="grid">
+      <article class="card primary">
+        <a class="shot" href="site/index.html?palette=blue" aria-label="Открыть вариант 1"><img src="screenshots/home-blue.png" alt="Вариант 1: тёмно-синий, белый и ледяной голубой"></a>
+        <div class="body">
+          <span class="badge">Ближе всего к логотипу</span>
+          <div class="num">Вариант 1</div>
+          <h2>Синий + ледяной голубой</h2>
+          <p class="desc">Спокойный технический вариант. Глубокий синий держит фотографии и таблицы, ледяной голубой выделяет действия и параметры. Наименьший риск при переходе с действующего сайта.</p>
+          <div class="swatches"><i style="--swatch:#111f32"></i><i style="--swatch:#fff"></i><i style="--swatch:#a7caff"></i><i style="--swatch:#1b53b3"></i></div>
+          <a class="button" href="site/index.html?palette=blue">Открыть вариант 1</a>
+          <div class="sub"><a href="site/catalog.html?palette=blue">Каталог</a><a href="site/services.html?palette=blue">Услуги</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="shot" href="site/index.html?palette=orange" aria-label="Открыть вариант 2"><img src="screenshots/home-orange.png" alt="Вариант 2: тёмно-синий, белый и оранжевый"></a>
+        <div class="body">
+          <div class="num">Вариант 2</div>
+          <h2>Тёмно-синий + оранжевый</h2>
+          <p class="desc">Оранжевый работает как сигнал действия: кнопки, цифры, активные состояния. Основа глубже, подложки теплее — подача ближе к печатному каталогу, чем к типовому веб-шаблону. Логотип остаётся сине-белым.</p>
+          <div class="swatches"><i style="--swatch:#16243a"></i><i style="--swatch:#fff"></i><i style="--swatch:#f26419"></i><i style="--swatch:#b8430b"></i></div>
+          <a class="button" href="site/index.html?palette=orange">Открыть вариант 2</a>
+          <div class="sub"><a href="site/catalog.html?palette=orange">Каталог</a><a href="site/services.html?palette=orange">Услуги</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="shot" href="site/index.html?palette=graphite" aria-label="Открыть вариант 3"><img src="screenshots/home-graphite.png" alt="Вариант 3: графит, минеральный светлый и зелёный"></a>
+        <div class="body">
+          <div class="num">Вариант 3</div>
+          <h2>Графит + зелёный</h2>
+          <p class="desc">Самая заметная смена айдентики: тёмно-зелёная основа вместо синей, минеральный светлый фон и свежий зелёный акцент. Логотип размещается на нейтральной светлой области.</p>
+          <div class="swatches"><i style="--swatch:#263a32"></i><i style="--swatch:#f3f4ef"></i><i style="--swatch:#76c7a3"></i><i style="--swatch:#28664e"></i></div>
+          <a class="button" href="site/index.html?palette=graphite">Открыть вариант 3</a>
+          <div class="sub"><a href="site/catalog.html?palette=graphite">Каталог</a><a href="site/services.html?palette=graphite">Услуги</a></div>
+        </div>
+      </article>
+    </div>
+
+    <section class="guide">
+      <h2>Как выбрать</h2>
+      <ol>
+        <li>Откройте вариант и посмотрите главную страницу: понятно ли, чем занимается компания и что сделать дальше.</li>
+        <li>Перейдите в каталог, откройте любую машину: видны ли характеристики и как читается таблица.</li>
+        <li>Посмотрите страницу услуг и одну страницу с телефона.</li>
+        <li>Напишите номер варианта ответным письмом или укажите его в акте. Если что-то не подходит — перечислите, что именно: фон, акцент, кнопки.</li>
+      </ol>
+      <p class="note">Это предварительный прототип: наполнение выборочное, полный ассортимент переносится на втором этапе. Форма заявки на сайте не отправляет данные — она готовит текст запроса для скачивания.</p>
+    </section>
+  </main>
+  <footer class="wrap">ДОЛЯ · Проект обновления сайта · Декабрь 2026</footer>
+</body>
+</html>
